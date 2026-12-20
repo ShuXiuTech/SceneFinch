@@ -8,8 +8,9 @@
   </p>
 
   <p>
-    <a href="https://shuxiutech.com/"><strong>🚀 Launch Web Editor (Free)</strong></a> ·
-    <a href="https://shuxiutech.com/screen-studio-alternative-windows.html"><strong>📖 Feature Guide</strong></a> ·
+    <a href="https://shuxiutech.com/"><strong>🚀 Try ScreenGlow Free</strong></a> ·
+    <a href="https://www.youtube.com/watch?v=_ocA5G1Edd4"><strong>▶ Watch the 60-second demo</strong></a> ·
+    <a href="https://chromewebstore.google.com/detail/mdbgfmhmbnkdcllmoeeibhfjobileamg"><strong>🧩 Chrome extension</strong></a> ·
     <a href="README.zh-CN.md"><strong>🇨🇳 中文说明</strong></a>
   </p>
 </div>
@@ -66,6 +67,18 @@ Export crisp **720p / 1080p / 4K** MP4 (H.264 + AAC) and looping **GIFs** direct
 | **Zoom-Locked Privacy Blur** | **Yes** | Yes |
 | **Audio Waveform & Trim Silences** | **Yes (1-click)** | Yes |
 | **Pricing** | **Free tier** · Pro `$7.9` (30d) / `$19` (1yr) | `$29/mo` or `$229` license |
+
+### Start free, upgrade only for watermark-free high-resolution output
+
+- **Free** — all editor features with a 1080p, 30fps watermarked MP4 export
+- **Pro 30-day pass** — `$7.90`, one-time payment
+- **Pro annual pass** — `$19`, one-time payment, up to three devices
+
+<a href="https://www.creem.io/stores/screenglow"><strong>Open the secure ScreenGlow checkout →</strong></a>
+
+Companion recorder:
+[Chrome](https://chromewebstore.google.com/detail/mdbgfmhmbnkdcllmoeeibhfjobileamg) ·
+[Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/screenglow-recorder-%E2%80%94-pro/oncnamecmbefljnbagimdcbfbpikfnnb)
 
 ---
 
